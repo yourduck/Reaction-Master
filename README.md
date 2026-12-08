@@ -6,7 +6,7 @@
 
 ## About
 
-Reaction Master v2 is an Arduino Uno R3-based multiplayer gaming project developed for the **Wameedh Arduino BootCamp Project Exhibition (Project 09)**.
+Reaction Master is an Arduino Uno R3-based multiplayer gaming project developed for the **Wameedh SC Arduino BootCamp Workshop Project Exhibition (Project 09)**.
 
 Designed for 1 to 4 players, the game features four different challenges testing reaction speed, timing accuracy, visual attention, and survival skills. It combines interactive hardware, LCD and OLED displays, sound effects, and EEPROM-based record storage to create an engaging gaming experience.
 
@@ -32,7 +32,7 @@ Designed for 1 to 4 players, the game features four different challenges testing
 - **1–4 Player Support:** Multiplayer gameplay with individual player buttons.
 - **Four Game Modes:** Reaction Speed, Hidden Time, Trap Mode, and Survival.
 - **False Start Detection:** Early button presses trigger a penalty.
-- **Dual Displays:** LCD 16×2 and OLED SSD1306 interfaces.
+- **Dual Displays:** LCD 16×2 I2C and OLED SSD1306 interfaces.
 - **Sound Effects:** Countdown beeps, start jingles, victory sounds, record tunes, and penalty sounds.
 - **Persistent Records:** Exhibition records saved in EEPROM and retained after power-off.
 - **Idle Mode:** After 20 seconds of inactivity, the displays and LEDs invite people to play.
@@ -60,7 +60,7 @@ Designed for 1 to 4 players, the game features four different challenges testing
 
 ![Simulation](docs/images/simulation-diagram.png)
 
-▶ [Run the simulation on Wokwi](PUT-LINK-HERE)
+▶ [Run the simulation on Wokwi](https://wokwi.com/projects/482865681636497409)
 
 ## 3D Model
 
