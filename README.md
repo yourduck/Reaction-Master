@@ -2,7 +2,7 @@
 
 > An Arduino-based multiplayer reaction game featuring four game modes, interactive displays, sound effects, persistent high scores, and a custom 3D-printed enclosure.
 
-![Banner](docs/images/banner.png)
+![Banner](Documentation/images/banner.jpeg)
 
 ## About
 
