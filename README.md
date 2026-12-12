@@ -28,7 +28,7 @@ Everything else (game rules, features, components, pin configuration) is in the 
 
 ## Team 09
 
-- **Supervisor:** Ms Farida Yakoubi ([@faizayakoubi05072006-boop](https://github.com/faizayakoubi05072006-boop))
+- **Supervisor:** Ms Faiza (Farida) Yakoubi ([@faizayakoubi05072006-boop](https://github.com/faizayakoubi05072006-boop))
 - Wissem Zaimeddine ([@yourduck](https://github.com/yourduck))
 - Chahin Ait Kaci ([@Chahin625](https://github.com/Chahin625))
 - Taha Gounina ([@taha-82](https://github.com/taha-82))
