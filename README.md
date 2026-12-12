@@ -13,8 +13,9 @@ Reaction Master is an Arduino Uno R3 project for 1 to 4 players, developed by **
 | 📄 **Full documentation** (description, game modes, components, pin map, build, results) | [Documentation/Reaction_Master_Documentation.pdf](Documentation/Reaction_Master_Documentation.pdf) |
 | 💻 **Source code** | [Firmware/ReactionMaster.ino](Firmware/ReactionMaster.ino) |
 | 🔌 **Circuit schematic** | [Hardware/circuit/elec_schematic.png](Hardware/circuit/elec_schematic.png) |
-| ▶ **Wokwi simulation** | [Run the simulation](https://wokwi.com/projects/482865681636497409) |
 | 🧩 **Wokwi wiring diagram** | [Hardware/circuit/wokwi_schematic.png](Hardware/circuit/wokwi_schematic.png) |
+| ▶ **Wokwi simulation** | [Run the simulation](https://wokwi.com/projects/482865681636497409) |
+
 
 ## Getting Started
 
