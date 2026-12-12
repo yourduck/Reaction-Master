@@ -62,17 +62,6 @@ Designed for 1 to 4 players, the game features four different challenges testing
 
 ▶ [Run the simulation on Wokwi](https://wokwi.com/projects/482865681636497409)
 
-## 3D Model
-
-![3D Model](docs/images/case-render.png)
-
-3D model files: [`hardware/3d-model/`](hardware/3d-model/)
-
-**Printing specifications:**
-- Material: PLA
-- Layer height: 0.2 mm
-- Infill: 20%
-- Supports: Not required
 
 ## Code
 
