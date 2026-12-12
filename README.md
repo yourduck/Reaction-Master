@@ -32,7 +32,7 @@ Everything else (game rules, features, components, pin configuration) is in the 
 - Wissem Zaimeddine ([@yourduck](https://github.com/yourduck))
 - Chahin Ait Kaci ([@Chahin625](https://github.com/Chahin625))
 - Taha Gounina ([@taha-82](https://github.com/taha-82))
-- 
+
 **Special thanks** to Oussama Belabbas ([@his-github-username](https://github.com/his-github-username)) for helping us throughout our journey. We truly appreciate it :) 
   
 ## License
