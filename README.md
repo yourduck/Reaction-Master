@@ -65,7 +65,7 @@ Designed for 1 to 4 players, the game features four different challenges testing
 
 ## Code
 
-Source code: [`src/reaction_game.ino`](src/reaction_game.ino)
+Source code: [`/reaction_game.ino`](src/reaction_game.ino)
 
 **Required libraries:**
 - LiquidCrystal_I2C
@@ -79,28 +79,13 @@ Source code: [`src/reaction_game.ino`](src/reaction_game.ino)
 3. Select **Arduino Uno R3** as your board.
 4. Connect your Arduino and upload the sketch.
 
-## Pin Configuration
-
-| Component | Arduino Pin |
-|---|---|
-| Player 1 Button | D2 |
-| Player 2 Button | D3 |
-| Player 3 Button | D4 |
-| Player 4 Button | D5 |
-| START/RESET Button | D6 |
-| Buzzer | D7 |
-| Red LEDs | D8, D9, D10 |
-| Green LED | D11 |
-| I2C SDA | A4 |
-| I2C SCL | A5 |
-
 ## Full Documentation
 
 📄 [Read the Project Documentation](docs/documentation.pdf)
 
-## Team
+## Team 09:
 
-- Name ([@github-username](https://github.com/username))
+- Supervisor: [@github-username](https://github.com/username))
 
 ## License
 
